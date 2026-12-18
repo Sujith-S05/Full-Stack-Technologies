@@ -10,7 +10,7 @@
 
 ## About This Repository
 
-This repository contains my learning materials, weekly journals, practical exercises, code examples, and project work related to Full Stack Development.
+This repository contains my learning materials, weekly journals, practical exercises, code examples, and project work related to Full Stack Development..
 
 The main objective is to understand how modern web applications are designed, developed, tested, and deployed.
 
