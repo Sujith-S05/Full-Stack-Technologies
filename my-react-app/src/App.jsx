@@ -2,8 +2,7 @@
 import { useState } from 'react';
 
 function App() {
-  const [page, setPage] = useState('register');
-  const [name, setName] = useState('');
+  const [page, setPage] = useState('login');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [message, setMessage] = useState('');
@@ -20,7 +19,7 @@ function App() {
           headers: {
             'Content-Type': 'application/json'
           },
-          body: JSON.stringify({ name, email, password })
+          body: JSON.stringify({ email, password })
         }
       );
 
@@ -30,11 +29,6 @@ function App() {
       if (response.ok && page === 'login') {
         setUser(data.name);
         setPage('dashboard');
-      }
-
-      if (response.ok && page === 'register') {
-        setPage('login');
-        setPassword('');
       }
     } catch {
       setMessage('Cannot connect to server');
@@ -65,20 +59,9 @@ function App() {
       boxShadow: '0 0 10px #ccc'
     }}>
       <h1>MyApp</h1>
-      <h2>{page === 'register' ? 'Registration' : 'Login'}</h2>
+      <h2>Login</h2>
 
       <form onSubmit={submitForm}>
-        {page === 'register' && (
-          <input
-            placeholder="Full Name"
-            value={name}
-            onChange={e => setName(e.target.value)}
-            required
-          />
-        )}
-
-        <br /><br />
-
         <input
           type="email"
           placeholder="Email"
@@ -100,20 +83,11 @@ function App() {
         <br /><br />
 
         <button type="submit">
-          {page === 'register' ? 'Register' : 'Login'}
+          Login
         </button>
       </form>
 
       <p>{message}</p>
-
-      <button onClick={() => {
-        setPage(page === 'register' ? 'login' : 'register');
-        setMessage('');
-      }}>
-        {page === 'register'
-          ? 'Already have an account? Login'
-          : 'New user? Register'}
-      </button>
     </div>
   );
 }
