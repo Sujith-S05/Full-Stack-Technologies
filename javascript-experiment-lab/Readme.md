@@ -263,11 +263,11 @@ The application is hosted using **GitHub Pages**.
 
 ### 🚀 Try the Application!
 
-<a href="https://sujith-s05.github.io/javascript-experiment-lab/">
+<a href="https://sujith-s05.github.io/Full-Stack-Technologies//">
   <img src="https://img.shields.io/badge/OPEN_STUDENT_RECORD_EXPLORER-6C5CE7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Live Application"/>
 </a>
 
-**[🌐 Visit Live Website](https://sujith-s05.github.io/javascript-experiment-lab/)**
+**[🌐 Visit Live Website]((https://sujith-s05.github.io/Full-Stack-Technologies/))**
 
 </div>
 
