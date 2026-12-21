@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://YOUR-USERNAME.github.io/javascript-experiment-lab/">
+    <img src="https://img.shields.io/badge/🚀_Live_Demo-Open_Website-blue?style=for-the-badge" alt="Live Demo">
+  </a>
+</p>
+
+# 🎓 Student Record Explorer
+
+## JavaScript Experiment Lab
 Week 03: JavaScript Fundamentals & Student Record Explorer
 
 Week Status: In Progress
