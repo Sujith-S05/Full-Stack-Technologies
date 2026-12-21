@@ -11,7 +11,7 @@
 
 <br>
 
-[![🚀 LIVE DEMO](https://img.shields.io/badge/🚀_LIVE_DEMO-CLICK_HERE-2ea44f?style=for-the-badge)](https://sujith-s05.github.io/javascript-experiment-lab/)
+[![🚀 LIVE DEMO](https://img.shields.io/badge/🚀_LIVE_DEMO-CLICK_HERE-2ea44f?style=for-the-badge)](https://sujith-s05.github.io/Full-Stack-Technologies/)
 
 <br>
 
