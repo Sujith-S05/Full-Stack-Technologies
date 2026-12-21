@@ -269,7 +269,7 @@ Repository: `javascript-experiment-lab`
 
 ### 🚀 Live Website
 
-[![Open Live Website](https://img.shields.io/badge/🚀_OPEN_LIVE_WEBSITE-2ea44f?style=for-the-badge)](https://sujith-s05.github.io/javascript-experiment-lab/)
+[![Open Live Website](https://img.shields.io/badge/🚀_OPEN_LIVE_WEBSITE-2ea44f?style=for-the-badge)](https://sujith-s05.github.io/Full-Stack-Technologies//)
 
 ### GitHub Pages Deployment Steps
 
