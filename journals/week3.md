@@ -327,18 +327,6 @@ This experiment strengthened the understanding of JavaScript fundamentals, DOM m
 
 ---
 
-## 🔗 11. References & Learning Resources
-
-- 📘 [MDN – JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
-- 📦 [MDN – JavaScript Array Methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
-- 🔤 [MDN – JavaScript String Methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
-- 🧩 [MDN – JavaScript Objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects)
-- 📄 [MDN – JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)
-- 📂 [MDN – File API](https://developer.mozilla.org/en-US/docs/Web/API/File_API)
-- 📥 [MDN – Blob API](https://developer.mozilla.org/en-US/docs/Web/API/Blob)
-- 🚀 [GitHub Pages Documentation](https://docs.github.com/en/pages)
-
----
 
 <div align="center">
 
