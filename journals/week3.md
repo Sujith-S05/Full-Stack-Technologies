@@ -1,25 +1,23 @@
 # 🚀 Week 03: JavaScript Fundamentals & Student Record Explorer
 
-\<div align="center">
+<div align="center">
 
 ## 💻 JavaScript Experiment Lab
 
+![Week](https://img.shields.io/badge/Week-03-blue?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-JavaScript-orange?style=for-the-badge)
+![Stack](https://img.shields.io/badge/Stack-HTML%20%7C%20CSS%20%7C%20JS-yellow?style=for-the-badge)
 
+<br>
 
-\
+[![🚀 LIVE DEMO](https://img.shields.io/badge/🚀_LIVE_DEMO-CLICK_HERE-2ea44f?style=for-the-badge)](https://sujith-s05.github.io/javascript-experiment-lab/)
 
-
-\<br>
-
-\<a href="[https://sujith-s05.github.io/javascript-experiment-lab/](https://sujith-s05.github.io/javascript-experiment-lab/)" target="\_blank">
-&#x20; \<img src="[https://img.shields.io/badge/🚀\_LIVE_DEMO-CLICK_HERE-2ea44f?style=for-the-badge](https://img.shields.io/badge/🚀_LIVE_DEMO-CLICK_HERE-2ea44f?style=for-the-badge)" alt="Live Demo">
-\</a>
-
-\<br>\<br>
+<br>
 
 **Explore the Student Record Explorer Application**
 
-\</div>
+</div>
 
 ---
 
@@ -55,16 +53,16 @@ The application allows users to manage student records, search information, calc
 
 ## 🛠️ 2. Technologies Used
 
-| Technology       | Purpose                       |
-| ---------------- | ----------------------------- |
-| 🌐 HTML5         | Web page structure            |
-| 🎨 CSS3          | Styling and responsive design |
-| ⚡ JavaScript     | Application functionality     |
-| 📄 JSON          | Data storage and exchange     |
-| 💻 VS Code       | Code editor                   |
-| 🌍 Google Chrome | Application execution         |
-| 🐙 GitHub        | Source code hosting           |
-| 🚀 GitHub Pages  | Website deployment            |
+| Technology | Purpose |
+|---|---|
+| 🌐 HTML5 | Web page structure |
+| 🎨 CSS3 | Styling and responsive design |
+| ⚡ JavaScript | Application functionality |
+| 📄 JSON | Data storage and exchange |
+| 💻 VS Code | Code editor |
+| 🌍 Google Chrome | Application execution |
+| 🐙 GitHub | Source code hosting |
+| 🚀 GitHub Pages | Website deployment |
 
 ---
 
@@ -118,13 +116,13 @@ const students = [
 
 **Array Methods Used**
 
-| Method      | Purpose                     |
-| ----------- | --------------------------- |
-| `push()`    | Add student records         |
-| `forEach()` | Display student records     |
-| `filter()`  | Search and filter records   |
-| `reduce()`  | Calculate average marks     |
-| `map()`     | Process student information |
+| Method | Purpose |
+|---|---|
+| `push()` | Add student records |
+| `forEach()` | Display student records |
+| `filter()` | Search and filter records |
+| `reduce()` | Calculate average marks |
+| `map()` | Process student information |
 
 ### 3.3 Strings
 
@@ -201,29 +199,29 @@ const records = JSON.parse(text);
 
 ## 🖥️ 4. Student Record Explorer – Project Features
 
-| Feature              | Description                    |
-| -------------------- | ------------------------------ |
-| ➕ Add Student        | Add new student details        |
-| 📋 Display Students  | Display records in a table     |
-| 🔍 Search Students   | Search by name or subject      |
-| 🗑️ Delete Student   | Remove student records         |
+| Feature | Description |
+|---|---|
+| ➕ Add Student | Add new student details |
+| 📋 Display Students | Display records in a table |
+| 🔍 Search Students | Search by name or subject |
+| 🗑️ Delete Student | Remove student records |
 | 🎓 Grade Calculation | Calculate grades automatically |
-| 📊 Average Marks     | Calculate average marks        |
-| 🏆 Highest Marks     | Identify the highest mark      |
-| 📥 Export JSON       | Download student information   |
-| 📤 Import JSON       | Upload student records         |
-| 🔄 Reset Samples     | Restore sample records         |
+| 📊 Average Marks | Calculate average marks |
+| 🏆 Highest Marks | Identify the highest mark |
+| 📥 Export JSON | Download student information |
+| 📤 Import JSON | Upload student records |
+| 🔄 Reset Samples | Restore sample records |
 
 ---
 
 ## 📊 5. Sample Student Records
 
-| ID | Name  | Subject          | Mark | Grade |
-| -- | ----- | ---------------- | ---: | ----- |
-| 1  | Asha  | Computer Science |   92 | A+    |
-| 2  | Ravi  | Mathematics      |   84 | A     |
-| 3  | Priya | Java             |   95 | A+    |
-| 4  | Kumar | Physics          |   76 | B     |
+| ID | Name | Subject | Mark | Grade |
+|---|---|---|---:|---|
+| 1 | Asha | Computer Science | 92 | A+ |
+| 2 | Ravi | Mathematics | 84 | A |
+| 3 | Priya | Java | 95 | A+ |
+| 4 | Kumar | Physics | 76 | B |
 
 ---
 
@@ -238,12 +236,12 @@ javascript-experiment-lab/
 └── 📘 README.md
 ```
 
-| File         | Responsibility           |
-| ------------ | ------------------------ |
-| `index.html` | Application structure    |
-| `style.css`  | Application design       |
-| `script.js`  | JavaScript functionality |
-| `README.md`  | Project documentation    |
+| File | Responsibility |
+|---|---|
+| `index.html` | Application structure |
+| `style.css` | Application design |
+| `script.js` | JavaScript functionality |
+| `README.md` | Project documentation |
 
 ---
 
@@ -267,15 +265,11 @@ javascript-experiment-lab/
 
 Repository: `javascript-experiment-lab`
 
-\<a href="[https://github.com/Sujith-S05/javascript-experiment-lab](https://github.com/Sujith-S05/javascript-experiment-lab)">
-&#x20; \<img src="[https://img.shields.io/badge/🐙\_VIEW_GITHUB_REPOSITORY-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/🐙_VIEW_GITHUB_REPOSITORY-181717?style=for-the-badge\&logo=github)" alt="GitHub Repository">
-\</a>
+[![GitHub Repository](https://img.shields.io/badge/🐙_VIEW_GITHUB_REPOSITORY-181717?style=for-the-badge&logo=github)](https://github.com/Sujith-S05/Full-Stack-Technologies/tree/main/javascript-experiment-lab)
 
 ### 🚀 Live Website
 
-\<a href="[https://sujith-s05.github.io/javascript-experiment-lab/](https://sujith-s05.github.io/javascript-experiment-lab/)">
-&#x20; \<img src="[https://img.shields.io/badge/🚀\_OPEN_LIVE_WEBSITE-2ea44f?style=for-the-badge](https://img.shields.io/badge/🚀_OPEN_LIVE_WEBSITE-2ea44f?style=for-the-badge)" alt="Open Live Website">
-\</a>
+[![Open Live Website](https://img.shields.io/badge/🚀_OPEN_LIVE_WEBSITE-2ea44f?style=for-the-badge)](https://sujith-s05.github.io/javascript-experiment-lab/)
 
 ### GitHub Pages Deployment Steps
 
@@ -292,18 +286,18 @@ Repository: `javascript-experiment-lab`
 
 ## 📚 9. Development Environment Summary
 
-| Tool / Technology | Usage                       |
-| ----------------- | --------------------------- |
-| HTML5             | Structure                   |
-| CSS3              | Styling                     |
-| JavaScript        | Logic and functionality     |
-| JSON              | Data representation         |
-| Blob API          | File creation               |
-| File API          | Reading uploaded files      |
-| VS Code           | Development                 |
-| Chrome            | Testing                     |
-| GitHub            | Version control and hosting |
-| GitHub Pages      | Live deployment             |
+| Tool / Technology | Usage |
+|---|---|
+| HTML5 | Structure |
+| CSS3 | Styling |
+| JavaScript | Logic and functionality |
+| JSON | Data representation |
+| Blob API | File creation |
+| File API | Reading uploaded files |
+| VS Code | Development |
+| Chrome | Testing |
+| GitHub | Version control and hosting |
+| GitHub Pages | Live deployment |
 
 ---
 
@@ -346,20 +340,16 @@ This experiment strengthened the understanding of JavaScript fundamentals, DOM m
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 🎯 Keep Learning | Keep Building | Keep Growing 🚀
 
 **JavaScript Experiment Lab – Week 03**
 
-\<br>
+<br>
 
-\<a href="./week2.md">
-&#x20; \<img src="[https://img.shields.io/badge/⬅️\_PREVIOUS-WEEK_02-blue?style=for-the-badge](https://img.shields.io/badge/⬅️_PREVIOUS-WEEK_02-blue?style=for-the-badge)" alt="Previous Week">
-\</a>
+[![Previous Week](https://img.shields.io/badge/⬅️_PREVIOUS-WEEK_02-blue?style=for-the-badge)](./week2.md)
 
-  
+[![Next Week](https://img.shields.io/badge/NEXT-WEEK_04-2ea44f?style=for-the-badge)](./week4.md)
 
-\<a href="./week4.md">   \<img src="[https://img.shields.io/badge/NEXT-WEEK_04-green?style=for-the-badge](https://img.shields.io/badge/NEXT-WEEK_04-green?style=for-the-badge)" alt="Next Week"> \</a>
-
-\</div>
+</div>
