@@ -1,41 +1,64 @@
-<p align="center">
-  <a href="https://YOUR-USERNAME.github.io/javascript-experiment-lab/">
-    <img src="https://img.shields.io/badge/🚀_Live_Demo-Open_Website-blue?style=for-the-badge" alt="Live Demo">
-  </a>
-</p>
+← Back to Course Journal
 
-# 🎓 Student Record Explorer
+<div align="center">
 
-## JavaScript Experiment Lab
-Week 03: JavaScript Fundamentals & Student Record Explorer
+🚀 Week 03: JavaScript Fundamentals & Student Record Explorer
+💻 JavaScript Experiment Lab
 
-Week Status: In Progress
+![Week](https://img.shields.io/badge/Week-03-blue?style=for-the-badge) ![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge) ![Focus](https://img.shields.io/badge/Focus-JavaScript-orange?style=for-the-badge) ![Technology](https://img.shields.io/badge/Stack-HTML%20%7C%20CSS%20%7C%20JS-yellow?style=for-the-badge)
 
-Overview
+<br>
 
-Explored JavaScript fundamentals through a practical project called Student Record Explorer as part of the JavaScript Experiment Lab.
+<a href="https://YOUR-USERNAME.github.io/javascript-experiment-lab/">
+<img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Click_Here-2ea44f?style=for-the-badge" alt="Live Demo">
+</a>
 
-The main objective was to understand and implement important JavaScript concepts, including Functions, Arrays, Strings, Objects, and File Handling, by developing a browser-based student record management application.
+<br>
 
-The project was structured using HTML, CSS, and JavaScript to create an interactive interface for managing student information.
+Explore the Student Record Explorer Application
 
-1. JavaScript Fundamentals
+</div>
 
-Studied the core JavaScript concepts required for developing interactive web applications.
+📌 Overview
 
-Functions
+This week focused on learning JavaScript fundamentals and applying them through a practical web development experiment.
 
-Functions are reusable blocks of code designed to perform specific tasks.
+Developed a browser-based application called Student Record Explorer using HTML, CSS, and JavaScript.
 
-Implemented functions for:
+The experiment demonstrates five important JavaScript concepts:
 
-Calculating student grades.
-Calculating average marks.
-Finding the highest mark.
-Displaying student records.
-Updating dashboard statistics.
+⚙️ Functions
+📦 Arrays
+🔤 Strings
+🧩 Objects
+📂 File Handling
 
-Example:
+The application allows users to manage student records, search information, calculate academic statistics, and import or export student data using JSON files.
+
+🎯 1. Experiment Objectives
+Understand the fundamentals of JavaScript.
+Implement functions for reusable operations.
+Store and manipulate student records using arrays.
+Process text using string methods.
+Represent student information using objects.
+Perform JSON file import and export operations.
+Develop an interactive browser-based application.
+🛠️ 2. Technologies Used
+Technology	Purpose
+🌐 HTML5	Web page structure
+🎨 CSS3	Styling and responsive design
+⚡ JavaScript	Application functionality
+📄 JSON	Data storage and exchange
+💻 VS Code	Code editor
+🌍 Google Chrome	Application execution
+🐙 GitHub	Source code hosting
+🚀 GitHub Pages	Website deployment
+⚙️ 3. JavaScript Concepts Implemented
+3.1 Functions
+
+Functions are reusable blocks of code that perform specific operations.
+
+Implementation: Grade Calculation
 
 javascript
 function getGrade(mark) {
@@ -44,42 +67,69 @@ function getGrade(mark) {
     if (mark >= 70) return "B";
     if (mark >= 60) return "C";
     if (mark >= 50) return "D";
+
     return "Needs practice";
 }
 
-Arrays
 
-Arrays are used to store multiple values in a single variable.
+Applications:
 
-Implemented an array of student objects to maintain student records.
+Calculate student grades.
+Calculate average marks.
+Find the highest mark.
+Update dashboard statistics.
+3.2 Arrays
 
-Explored the following array methods:
+Arrays are used to store multiple student records.
+
+javascript
+const students = [
+    {
+        id: 1,
+        name: "Asha",
+        subject: "Computer Science",
+        mark: 92
+    },
+    {
+        id: 2,
+        name: "Ravi",
+        subject: "Mathematics",
+        mark: 84
+    }
+];
+
+
+Array Methods Used:
 
 Method	Purpose
-push()	Add a new student
+push()	Add student records
 forEach()	Display student records
-filter()	Search and filter records
-map()	Transform student data
-reduce()	Calculate total and average marks
-Strings
+filter()	Search and delete records
+reduce()	Calculate average marks
+map()	Process student information
+3.3 Strings
 
-Strings are used to store and manipulate text data.
+String methods are used to search and process student information.
 
-Implemented string operations for searching student names and subjects.
+javascript
+const query = searchInput.value.trim().toLowerCase();
 
-Explored:
+const foundStudents = students.filter(student => {
+    return (
+        student.name.toLowerCase().includes(query) ||
+        student.subject.toLowerCase().includes(query)
+    );
+});
 
-trim()
-toLowerCase()
-includes()
 
-These methods allow case-insensitive searching and remove unnecessary spaces.
+String Methods Used:
 
-Objects
+trim() – Removes unnecessary spaces.
+toLowerCase() – Converts text into lowercase.
+includes() – Checks whether text contains a search value.
+3.4 Objects
 
-Objects store related information using key-value pairs.
-
-Created student objects containing:
+Objects store student information in key-value pairs.
 
 javascript
 const student = {
@@ -90,173 +140,157 @@ const student = {
 };
 
 
-Each student record is represented as an object containing an ID, name, subject, and mark.
+Each student object contains:
 
-File Handling
+🆔 Student ID
+👤 Student Name
+📚 Subject
+📊 Marks
+3.5 File Handling – JSON
 
-Explored JSON-based file handling to import and export student records.
+JSON is used to store and exchange student information.
 
-Important JavaScript methods and APIs:
+Export JSON:
 
-JSON.stringify() – Converts JavaScript objects into JSON text.
-JSON.parse() – Converts JSON text into JavaScript data.
-Blob() – Creates file-like data.
-URL.createObjectURL() – Generates a temporary download URL.
-File.text() – Reads the contents of an imported file.
+javascript
+const jsonText = JSON.stringify(students, null, 2);
 
-These features allow student records to be downloaded and uploaded as JSON files.
+const blob = new Blob(
+    [jsonText],
+    { type: "application/json" }
+);
 
-2. Student Record Explorer
 
-Developed the concept and implementation of a browser-based student management application.
+Import JSON:
 
-The application allows users to manage student information through an interactive dashboard.
+javascript
+const text = await file.text();
 
-Main Features
-Add new student records.
-Display student information in a table.
-Search students by name or subject.
-Delete existing student records.
-Automatically calculate student grades.
-Calculate the total number of students.
-Calculate average marks.
-Find the highest mark.
-Export student records as JSON.
-Import student records from JSON files.
-Validate imported JSON data.
-Reset sample student records.
-Sample Student Data
-ID	Name	Subject	Mark
-1	Asha	Computer Science	92
-2	Ravi	Mathematics	84
-3	Priya	Java	95
-4	Kumar	Physics	76
-3. Project Structure
+const records = JSON.parse(text);
 
-Organized the application into four separate files to maintain a clean project structure.
 
+File Handling Features:
+
+⬇️ Export student records as JSON.
+⬆️ Import previously saved JSON files.
+✅ Validate imported student records.
+⚠️ Display errors for invalid files.
+🖥️ 4. Student Record Explorer – Project Features
+
+Developed an interactive student management dashboard combining the five JavaScript concepts.
+
+Feature	Description
+➕ Add Student	Add new student details
+📋 Display Students	Display records in a table
+🔍 Search Students	Search by name or subject
+🗑️ Delete Student	Remove student records
+🎓 Grade Calculation	Calculate grades automatically
+📊 Average Marks	Calculate average marks
+🏆 Highest Marks	Identify the highest mark
+📥 Export JSON	Download student information
+📤 Import JSON	Upload student records
+🔄 Reset Samples	Restore sample records
+📊 5. Sample Student Records
+ID	Name	Subject	Mark	Grade
+1	Asha	Computer Science	92	A+
+2	Ravi	Mathematics	84	A
+3	Priya	Java	95	A+
+4	Kumar	Physics	76	B
+📁 6. Project Structure
 text
 javascript-experiment-lab/
 │
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+├── 📄 index.html
+├── 🎨 style.css
+├── ⚡ script.js
+└── 📘 README.md
 
-index.html
+File	Responsibility
+index.html	Application structure
+style.css	Application design
+script.js	JavaScript functionality
+README.md	Project documentation
+▶️ 7. How to Run the Project
+📂 Open the project folder in Visual Studio Code.
+📝 Create the four project files.
+💻 Add the HTML, CSS, JavaScript, and README code.
+💾 Save all files.
+🌐 Open index.html in Google Chrome.
+🧪 Test all student management features.
+📂 Test JSON import and export.
 
-Created the main structure of the application.
+Note: This application runs directly in a browser and does not require Node.js, Express.js, or an external database.
 
-Implemented:
+🌍 8. GitHub Repository & Live Deployment
+🐙 GitHub Repository
 
-Application header.
-Student statistics dashboard.
-Student registration form.
-Search input.
-Student records table.
-JSON import and export controls.
-style.css
+Repository: javascript-experiment-lab
 
-Designed the user interface using CSS.
+🔗 View Source Code on GitHub
 
-Implemented:
+🚀 Live Website
 
-Dashboard layouts.
-Colours and typography.
-Statistics cards.
-Form and button styling.
-Student table design.
-Responsive layout for mobile devices.
-script.js
+Student Record Explorer
 
-Implemented the main application functionality using JavaScript.
+🔗 Open Live Website
 
-Included:
+GitHub Pages Deployment Steps
+Create a GitHub repository.
+Upload all four project files.
+Navigate to Settings → Pages.
+Select Deploy from a branch.
+Choose the main branch.
+Select the /(root) folder.
+Click Save.
+Wait for deployment and open the published website.
+📚 9. Development Environment Summary
+Tool / Technology	Usage
+HTML5	Structure
+CSS3	Styling
+JavaScript	Logic and functionality
+JSON	Data representation
+Blob API	File creation
+File API	Reading uploaded files
+VS Code	Development
+Chrome	Testing
+GitHub	Version control and hosting
+GitHub Pages	Live deployment
+💡 10. Key Learnings
+⚙️ Understood JavaScript functions and reusable operations.
+📦 Learned array creation and manipulation.
+🔤 Applied string methods for searching and processing text.
+🧩 Used objects to represent structured student information.
+📂 Implemented JSON parsing and stringification.
+📥 Explored browser-based file importing and exporting.
+🛡️ Implemented data validation and error handling.
+🖥️ Developed an interactive student management application.
+🚀 Learned the basics of deploying a static website using GitHub Pages.
+🏁 Conclusion
 
-Student data management.
-Functions and array operations.
-Search functionality.
-Grade calculation.
-Dashboard statistics.
-Student deletion.
-JSON import and export.
-Imported data validation.
-README.md
+Week 03 provided practical experience in JavaScript programming through the development of the Student Record Explorer application.
 
-Prepared project documentation describing:
+The experiment demonstrated how Functions, Arrays, Strings, Objects, and File Handling can work together to create an interactive web application.
 
-Project overview.
-Aim and objectives.
-Features.
-Technologies used.
-JavaScript concepts.
-Project structure.
-Instructions to run the application.
-4. Technologies Used
-Technology	Purpose
-HTML5	Application structure
-CSS3	Styling and responsive design
-JavaScript	Application functionality
-JSON	Student data storage and exchange
-Visual Studio Code	Code editor
-Google Chrome	Application testing
-GitHub	Source code hosting
-GitHub Pages	Website deployment
-5. Practical Implementation
+By combining HTML, CSS, and JavaScript, a functional student management dashboard was developed with searching, adding, deleting, calculating, and JSON file management capabilities.
 
-Worked through the following implementation steps:
+This experiment strengthened the understanding of JavaScript fundamentals, DOM manipulation, data processing, and frontend application development.
 
-Planned the Student Record Explorer application.
-Created the project folder in Visual Studio Code.
-Created the four project files.
-Implemented the HTML structure.
-Designed the interface using CSS.
-Implemented JavaScript functions and data structures.
-Added student management operations.
-Implemented search and filtering functionality.
-Added automatic grade and statistics calculations.
-Implemented JSON file import and export.
-Added validation for imported student records.
-Prepared the README documentation.
-6. GitHub Pages Deployment
+🔗 11. References & Learning Resources
+📘 MDN – JavaScript Guide
+📦 MDN – JavaScript Array Methods
+🔤 MDN – JavaScript String Methods
+🧩 MDN – JavaScript Objects
+📄 MDN – JSON
+📂 MDN – File API
+📥 MDN – Blob API
+🚀 GitHub Pages Documentation
 
-Prepared the project structure and documentation for GitHub hosting.
+<div align="center">
 
-The planned deployment process includes:
+🎯 Keep Learning | Keep Building | Keep Growing 🚀
 
-Creating a GitHub repository.
-Uploading all four project files.
-Opening repository Settings.
-Navigating to GitHub Pages.
-Selecting the main branch and root directory.
-Publishing the website using GitHub Pages.
+JavaScript Experiment Lab – Week 03
 
-Project Repository: javascript-experiment-lab
+⬅️ Previous: Week 02   |   Next: Week 04 ➡️
 
-Live Website: Student Record Explorer – GitHub Pages
-
-Replace YOUR-USERNAME with your actual GitHub username after creating the repository and deploying the website.
-
-7. Key Takeaways
-Understood the fundamentals of JavaScript functions, arrays, strings, and objects.
-Learned how to manipulate arrays using push(), forEach(), filter(), map(), and reduce().
-Practised string manipulation and searching.
-Understood how objects represent structured student information.
-Learned JSON parsing and stringification.
-Explored browser file handling using Blob and File APIs.
-Developed an interactive student record management application.
-Understood how HTML, CSS, and JavaScript work together.
-Prepared project documentation and explored GitHub Pages deployment.
-Conclusion
-
-Week 03 focused on learning JavaScript fundamentals through practical implementation.
-
-The Student Record Explorer project provided an opportunity to apply functions, arrays, strings, objects, and file handling in a real-world application.
-
-By combining HTML, CSS, and JavaScript, an interactive student management dashboard was designed with features for adding, searching, deleting, calculating, importing, and exporting student records.
-
-This session provided a practical foundation for understanding JavaScript and developing interactive frontend applications.
-
-Next Step: Test the complete application, improve student data persistence using localStorage, and publish the project using GitHub Pages.
-
-← Previous: Week 02 • Next: Week 04 →
+</div>
