@@ -285,7 +285,7 @@ This experiment strengthened the understanding of JavaScript fundamentals, DOM m
 📥 MDN – Blob API
 🚀 GitHub Pages Documentation
 
-<div align="center">
+</div align="center">
 
 🎯 Keep Learning | Keep Building | Keep Growing 🚀
 
